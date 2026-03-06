@@ -1,0 +1,14 @@
+2026-02-04T12:27:23.316+05:30  INFO 24396 --- [loganalyzer] [main] c.d.loganalyzer.LoganalyzerApplication   : Starting LoganalyzerApplication using Java 24.0.2 with PID 24396 (C:\Users\prath\OneDrive\Documents\Debug-Assist\loganalyzer\target\classes started by prath in C:\Users\prath\OneDrive\Documents\Debug-Assist\loganalyzer)
+2026-02-04T12:27:23.327+05:30 DEBUG 24396 --- [loganalyzer] [main] c.d.loganalyzer.LoganalyzerApplication   : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-02-04T12:27:23.329+05:30  INFO 24396 --- [loganalyzer] [main] c.d.loganalyzer.LoganalyzerApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-02-04T12:27:24.844+05:30  INFO 24396 --- [loganalyzer] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-04T12:27:24.868+05:30  INFO 24396 --- [loganalyzer] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-04T12:27:24.869+05:30  INFO 24396 --- [loganalyzer] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-04T12:27:24.937+05:30  INFO 24396 --- [loganalyzer] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1519 ms
+2026-02-04T12:27:25.570+05:30  INFO 24396 --- [loganalyzer] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-02-04T12:27:25.580+05:30  INFO 24396 --- [loganalyzer] [main] c.d.loganalyzer.LoganalyzerApplication   : Started LoganalyzerApplication in 3.142 seconds (process running for 3.88)
+2026-02-04T12:28:36.873+05:30  INFO 24396 --- [loganalyzer] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-04T12:28:36.873+05:30  INFO 24396 --- [loganalyzer] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-02-04T12:28:36.873+05:30  INFO 24396 --- [loganalyzer] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-02-04T12:52:55.629+05:30  INFO 24396 --- [loganalyzer] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-02-04T12:52:55.644+05:30  INFO 24396 --- [loganalyzer] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
